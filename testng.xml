@@ -6,4 +6,9 @@
             <class name="com.ai.automation.tests.SelfHealingTest"/>
         </classes>
     </test>
+    <test name="Test Data Generation Tests">
+        <classes>
+            <class name="com.ai.automation.tests.TestDataGeneratorTest"/>
+        </classes>
+    </test>
 </suite>
