@@ -1,0 +1,14 @@
+{
+  "name": "ai-powered-qa-framework",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/demo.js",
+    "demo:ollama": "node src/demo.js --ollama"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
