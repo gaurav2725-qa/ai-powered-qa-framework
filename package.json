@@ -6,7 +6,9 @@
   "scripts": {
     "test": "node --test",
     "demo": "node src/demo.js",
-    "demo:ollama": "node src/demo.js --ollama"
+    "demo:ollama": "node src/demo.js --ollama",
+    "evaluate:fixture": "node scripts/evaluate.js",
+    "evaluate:ollama": "node scripts/evaluate.js --ollama"
   },
   "engines": {
     "node": ">=20"
